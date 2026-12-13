@@ -1,5 +1,9 @@
 # PS1 Launcher Compiler (ePSXe) — Windows GUI
 
+<p align="center">
+  <img src="./preview.jpg" alt="PS1 Launcher Compiler GUI" width="700" />
+</p>
+
 Aplikasi Windows GUI standalone untuk membuat file launcher executable (`.exe`) yang menjalankan file image **PlayStation 1** (`.bin`, `.cue`, `.iso`, `.img`, `.pbp`, `.chd`, `.ccd`, `.mdf`, `.ecm`) secara langsung melalui emulator **ePSXe** menggunakan path relatif.
 
 > **Catatan:** Repositori ini hanya berisi utilitas pembuat launcher (compiler GUI & skrip rebuild). Tidak ada file game, ROM/ISO, atau file BIOS konsol yang disertakan.
